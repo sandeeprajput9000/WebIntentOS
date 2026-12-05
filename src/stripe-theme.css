@@ -1,0 +1,350 @@
+/* Stripe Modern: white space, precise borders, one restrained violet accent. */
+:root {
+  --ink: #061b31;
+  --muted: #52677b;
+  --line: #e5edf5;
+  --panel: #ffffff;
+  --nav: #ffffff;
+  --blue: #533afd;
+  --blue-dark: #4330d7;
+  --mint: #b9b9f9;
+  --violet: #7a69ee;
+  --shadow: none;
+  color: #061b31;
+  background: #ffffff;
+  font-family: Inter, "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+html, body, #root { min-height: 100%; background: #fff; }
+body { color: #061b31; }
+h1, h2, h3, h4, .metric-value, .sidebar-brand, .login-brand {
+  color: #061b31;
+  font-family: Inter, "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  letter-spacing: -.025em;
+}
+
+.glass-root, .glass-app-shell {
+  --glass-ink: #061b31;
+  --glass-muted: #52677b;
+  --glass-soft: #8494a4;
+  --glass-line: #e5edf5;
+  --glass-panel: #fff;
+  --glass-panel-strong: #fff;
+  --glass-coral: #533afd;
+  --glass-coral-deep: #4330d7;
+  --glass-shadow: none;
+  color: #061b31;
+  background: #fff;
+  font-family: Inter, "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+.glass-root.theme-dark, .glass-app-shell.theme-dark {
+  --glass-ink: #eef3f9;
+  --glass-muted: #bdc9d6;
+  --glass-soft: #8fa0b2;
+  --glass-line: #2a3e53;
+  --glass-panel: #10243a;
+  --glass-panel-strong: #0d2035;
+  --glass-coral: #a59bff;
+  --glass-coral-deep: #8b7dff;
+  --glass-shadow: none;
+  color: #eef3f9;
+  background: #081a2d;
+}
+
+.glass-root .ambient-backdrop, .glass-app-shell > .ambient-backdrop { display: none; }
+.glass-app-shell.app-shell { background: #fff !important; }
+.glass-app-shell.app-shell.theme-dark { background: #081a2d !important; }
+.glass-root.theme-dark { background: #081a2d; }
+
+/* Sidebar and utility bar */
+.dock-sidebar.sidebar {
+  background: #fff;
+  color: #061b31;
+  border: 1px solid #e5edf5;
+  border-radius: 6px;
+  box-shadow: none;
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+
+.dock-brand b, .dock-brand small { color: #061b31; }
+.dock-brand b span, .login-brand span span { color: #533afd; }
+.dock-brand .brand-mark, .glass-root .brand-mark {
+  color: #fff;
+  background: #533afd;
+  border-radius: 4px;
+  box-shadow: none;
+}
+.dock-workspace { background: #fff; border-color: #e5edf5; border-radius: 6px; }
+.workspace-avatar { background: #f0efff; color: #4330d7; border-radius: 4px; }
+.dock-workspace b, .dock-workspace small { color: #061b31; }
+.dock-caption { color: #6a7f93; letter-spacing: .04em; }
+.dock-command-trigger { background: #fff; border-color: #d9e3ee; border-radius: 4px; color: #52677b; }
+.dock-command-trigger kbd { background: #f4f6fa; border-color: #e5edf5; border-radius: 3px; }
+.dock-link { color: #42566a; border-radius: 4px; }
+.dock-link:hover { color: #061b31; background: #f7f8fa; }
+.dock-active-pill { background: #f0efff; border-radius: 4px; }
+.dock-link.active { color: #4330d7; }
+.dock-badge { color: #4330d7; background: #f0efff; border-radius: 999px; }
+.dock-note { background: #f8f8ff; border: 1px solid #e9e7ff; border-radius: 6px; }
+.dock-note b, .dock-note p { color: #253b52; }
+.dock-note-icon { color: #533afd; background: #eeecff; border-radius: 4px; }
+.dock-account { border-color: #e5edf5; }
+.dock-account-copy b, .dock-account-copy small { color: #061b31; }
+.dock-user-avatar { color: #4330d7; background: #f0efff; border-radius: 4px; }
+.dock-icon-button { color: #52677b; }
+
+.glass-topbar.topbar {
+  background: #fff;
+  border: 1px solid #e5edf5;
+  border-radius: 6px;
+  box-shadow: none;
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+.breadcrumb span, .breadcrumb svg { color: #6b7d8f; }
+.breadcrumb b { color: #061b31; font-weight: 500; }
+.utility-pill, .theme-switch {
+  color: #533afd;
+  background: #fff;
+  border: 1px solid #c9c8f7;
+  border-radius: 4px;
+  box-shadow: none;
+}
+.utility-pill:hover, .theme-switch:hover { color: #4330d7; background: #fafaff; border-color: #9c96f2; box-shadow: none; }
+.theme-dark .dock-sidebar.sidebar, .theme-dark .glass-topbar.topbar { background: #0d2035; color: #eef3f9; border-color: #2a3e53; }
+.theme-dark .dock-brand b, .theme-dark .dock-brand small, .theme-dark .dock-workspace b, .theme-dark .dock-workspace small,
+.theme-dark .dock-account-copy b, .theme-dark .dock-account-copy small, .theme-dark .breadcrumb b { color: #eef3f9; }
+.theme-dark .dock-command-trigger, .theme-dark .dock-workspace, .theme-dark .utility-pill, .theme-dark .theme-switch { background: #10243a; color: #dce5ef; border-color: #2a3e53; }
+.theme-dark .dock-link { color: #bdc9d6; }
+.theme-dark .dock-link.active { color: #c4bdff; }
+.theme-dark .dock-active-pill { background: #26234a; }
+.theme-dark .dock-note { background: #132940; border-color: #2a3e53; }
+.theme-dark .dock-note b, .theme-dark .dock-note p, .theme-dark .dock-account-trigger { color: #dce5ef; }
+
+/* Spacious, flat content hierarchy */
+.glass-app-shell .main-wrap { background: transparent; }
+.glass-app-shell .page-content { max-width: 1500px; padding: 32px 36px 28px; }
+.glass-app-shell .page-heading { margin-bottom: 32px; }
+.glass-app-shell .page-heading .eyebrow { color: #657b90; font-size: 12px; letter-spacing: .01em; text-transform: none; }
+.glass-app-shell .page-heading h1 { color: #061b31; font-size: 32px; line-height: 1.1; font-weight: 300; letter-spacing: -.02em; }
+.glass-app-shell .page-heading p { color: #52677b; font-size: 14px; line-height: 1.45; }
+.theme-dark .glass-app-shell .page-heading h1, .theme-dark .glass-app-shell .page-content h2,
+.theme-dark .glass-app-shell .page-content h3, .theme-dark .glass-app-shell .page-content h4 { color: #eef3f9; }
+.theme-dark .glass-app-shell .page-heading p, .theme-dark .glass-app-shell .panel-heading p,
+.theme-dark .glass-app-shell .table-toolbar p, .theme-dark .glass-app-shell .metric-detail { color: #bdc9d6; }
+
+.glass-app-shell .metric-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.glass-app-shell .dashboard-grid { gap: 16px; margin-top: 16px; }
+.glass-app-shell .panel, .glass-app-shell .metric-card, .glass-app-shell .modal-card,
+.glass-app-shell .ticket-drawer, .glass-app-shell .report-type, .glass-app-shell .engineer-card,
+.glass-app-shell .role-card, .glass-app-shell .history-panel, .glass-app-shell .table-panel,
+.glass-app-shell .generated-reports, .glass-app-shell .workflow-list-panel,
+.glass-app-shell .ticket-summary-strip, .glass-app-shell .history-row, .glass-app-shell .workflow-row,
+.glass-app-shell .report-row, .glass-app-shell .login-card {
+  color: #061b31;
+  background: #fff;
+  border: 1px solid #e5edf5;
+  border-radius: 6px;
+  box-shadow: none;
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+.theme-dark .glass-app-shell .panel, .theme-dark .glass-app-shell .metric-card,
+.theme-dark .glass-app-shell .modal-card, .theme-dark .glass-app-shell .ticket-drawer,
+.theme-dark .glass-app-shell .report-type, .theme-dark .glass-app-shell .engineer-card,
+.theme-dark .glass-app-shell .role-card, .theme-dark .glass-app-shell .history-panel,
+.theme-dark .glass-app-shell .table-panel, .theme-dark .glass-app-shell .generated-reports,
+.theme-dark .glass-app-shell .workflow-list-panel, .theme-dark .glass-app-shell .ticket-summary-strip,
+.theme-dark .glass-app-shell .history-row, .theme-dark .glass-app-shell .workflow-row,
+.theme-dark .glass-app-shell .report-row, .theme-dark .glass-app-shell .login-card {
+  color: #eef3f9;
+  background: #10243a;
+  border-color: #2a3e53;
+  box-shadow: none;
+}
+.glass-app-shell .panel { padding: 20px; }
+.glass-app-shell .metric-card { min-height: 158px; padding: 20px; }
+.glass-app-shell .panel-heading h3, .glass-app-shell .table-toolbar h3,
+.glass-app-shell .section-heading h2 { color: #061b31; font-size: 16px; font-weight: 500; letter-spacing: -.01em; }
+.glass-app-shell .panel-heading p, .glass-app-shell .table-toolbar p,
+.glass-app-shell .section-heading p { color: #52677b; font-size: 13px; }
+.glass-app-shell .metric-value { color: #061b31; font-size: 32px; font-weight: 400; letter-spacing: -.02em; }
+.glass-app-shell .metric-label { color: #253b52; font-size: 14px; font-weight: 400; }
+.glass-app-shell .metric-detail { color: #667b8e; font-size: 12px; }
+.theme-dark .glass-app-shell .metric-value, .theme-dark .glass-app-shell .metric-label { color: #eef3f9; }
+.theme-dark .glass-app-shell .panel-heading h3, .theme-dark .glass-app-shell .table-toolbar h3,
+.theme-dark .glass-app-shell .section-heading h2 { color: #eef3f9; }
+
+/* Violet is the sole strong accent. */
+.glass-app-shell .metric-icon, .glass-app-shell .metric-icon.blue, .glass-app-shell .metric-icon.violet,
+.glass-app-shell .metric-icon.amber, .glass-app-shell .metric-icon.rose, .glass-app-shell .metric-icon.green {
+  color: #533afd;
+  background: #f0efff;
+  border-radius: 6px;
+}
+.theme-dark .glass-app-shell .metric-icon, .theme-dark .glass-app-shell .metric-icon.blue,
+.theme-dark .glass-app-shell .metric-icon.violet, .theme-dark .glass-app-shell .metric-icon.amber,
+.theme-dark .glass-app-shell .metric-icon.rose, .theme-dark .glass-app-shell .metric-icon.green {
+  color: #b9b9f9;
+  background: #26234a;
+}
+.glass-app-shell .button { min-height: 48px; padding: 0 24px; border-radius: 4px; font-size: 14px; font-weight: 500; box-shadow: none; }
+.glass-app-shell .button.primary { color: #fff; background: #533afd; border-color: #533afd; }
+.glass-app-shell .button.primary:hover:not(:disabled) { color: #fff; background: #4330d7; border-color: #4330d7; box-shadow: none; }
+.glass-app-shell .button.secondary, .glass-app-shell .button.ghost { color: #533afd; background: #fff; border-color: #b9b9f9; }
+.glass-app-shell .button.secondary:hover, .glass-app-shell .button.ghost:hover { background: #fafaff; border-color: #8d83ee; }
+.glass-app-shell .button.compact { min-height: 36px; padding: 0 12px; font-size: 12px; }
+.glass-app-shell .button.primary:after { display: none; }
+.glass-app-shell .link-button { color: #533afd; font-size: 14px; }
+.theme-dark .glass-app-shell .button.primary { background: #6656e9; border-color: #6656e9; }
+.theme-dark .glass-app-shell .button.secondary, .theme-dark .glass-app-shell .button.ghost { color: #c4bdff; background: #10243a; border-color: #565087; }
+.theme-dark .glass-app-shell .link-button { color: #b9b9f9; }
+.glass-app-shell .icon-button { color: #536a7e; border-radius: 4px; }
+.theme-dark .glass-app-shell .icon-button { color: #bdc9d6; }
+
+.glass-app-shell input, .glass-app-shell select, .glass-app-shell textarea, .glass-root input {
+  color: #061b31;
+  background: #fff;
+  border: 1px solid #d8e2ed;
+  border-radius: 4px;
+  padding: 14px 16px;
+  font-size: 14px;
+  box-shadow: none;
+}
+.glass-app-shell input:focus, .glass-app-shell select:focus, .glass-app-shell textarea:focus,
+.glass-root input:focus { border-color: #8e84ef; outline: 0; box-shadow: 0 0 0 3px rgba(83, 58, 253, .1); }
+.theme-dark .glass-app-shell input, .theme-dark .glass-app-shell select,
+.theme-dark .glass-app-shell textarea, .theme-dark .glass-root input {
+  color: #eef3f9; background: #0d2035; border-color: #34495f;
+}
+.glass-app-shell input::placeholder, .glass-app-shell textarea::placeholder { color: #8494a4; }
+
+/* Existing dashboard hero and report surfaces, restyled as calm product panels. */
+.glass-app-shell .command-hero {
+  color: #061b31;
+  background: #f8f8ff;
+  border: 1px solid #e5e2ff;
+  border-radius: 6px;
+  box-shadow: none;
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+.glass-app-shell .command-hero:after { display: none; }
+.glass-app-shell .hero-orb { display: none; }
+.glass-app-shell .command-hero .eyebrow.light { color: #53677c; }
+.glass-app-shell .command-hero h2 { color: #061b31; font-size: 32px !important; font-weight: 300; letter-spacing: -.02em; }
+.glass-app-shell .command-hero h2 em { color: #533afd; background: none; -webkit-text-fill-color: currentColor; animation: none; }
+.glass-app-shell .command-hero p { color: #52677b; font-size: 14px; }
+.glass-app-shell .hero-input-wrap { background: #fff; border: 1px solid #d8e2ed; border-radius: 4px; box-shadow: none; }
+.glass-app-shell .hero-input-wrap input { color: #061b31; }
+.glass-app-shell .hero-input-wrap button { color: #fff; background: #533afd; border-radius: 4px; }
+.glass-app-shell .hero-examples button { color: #533afd; background: #fff; border-color: #d9d6fc; border-radius: 999px; }
+.glass-app-shell .hero-ring-card { background: #fff; border: 1px solid #e5edf5; border-radius: 6px; box-shadow: none; -webkit-backdrop-filter: none; backdrop-filter: none; transform: none; }
+.glass-app-shell .hero-ring-track { stroke: #e5edf5; }
+.glass-app-shell .hero-ring-progress { stroke: #533afd; filter: none; }
+.glass-app-shell .hero-ring-center>b, .glass-app-shell .ring-caption b { color: #061b31; }
+.glass-app-shell .hero-ring-center>span, .glass-app-shell .ring-caption small { color: #667b8e; }
+.glass-app-shell .ring-caption-icon { color: #533afd; background: #f0efff; }
+.glass-app-shell .float-plan, .glass-app-shell .float-verified { animation: none; }
+.glass-app-shell .float-card { color: #061b31; background: #fff; border: 1px solid #e5edf5; border-radius: 6px; box-shadow: none; -webkit-backdrop-filter: none; backdrop-filter: none; }
+.glass-app-shell .float-card b { color: #061b31; }
+.glass-app-shell .float-card small { color: #667b8e; }
+.glass-app-shell .report-feature { color: #061b31; background: #f8f8ff; border: 1px solid #e5e2ff; border-radius: 6px; box-shadow: none; }
+.glass-app-shell .report-feature .eyebrow, .glass-app-shell .report-feature p { color: #52677b; }
+.glass-app-shell .report-feature h2 { color: #061b31; font-size: 24px; font-weight: 300; }
+.glass-app-shell .report-feature a { color: #533afd; }
+.glass-app-shell .report-feature-icon { color: #533afd; background: #f0efff; border-color: #e5e2ff; border-radius: 6px; }
+.glass-app-shell .report-feature-mark { color: #b9b9f9; }
+
+.segmented-switch { background: #fff; border: 1px solid #e5edf5; border-radius: 6px; }
+.segmented-switch button { min-height: 32px; color: #52677b; font-size: 12px; border-radius: 4px; }
+.segmented-switch button.active { color: #533afd; background: #f0efff; box-shadow: none; }
+.theme-dark .segmented-switch { background: #0d2035; border-color: #2a3e53; }
+.theme-dark .segmented-switch button.active { color: #c4bdff; background: #26234a; box-shadow: none; }
+
+.glass-app-shell .sla-gauge-track, .glass-app-shell .load-gauge-track { stroke: #e5edf5; }
+.glass-app-shell .sla-gauge-progress, .glass-app-shell .load-gauge-progress { stroke: #533afd; filter: none; }
+.theme-dark .glass-app-shell .sla-gauge-track, .theme-dark .glass-app-shell .load-gauge-track { stroke: #2a3e53; }
+.theme-dark .glass-app-shell .sla-gauge-progress, .theme-dark .glass-app-shell .load-gauge-progress { stroke: #a59bff; }
+.glass-app-shell .recharts-default-tooltip { color: #fff !important; background: #061b31 !important; border: 1px solid #33485e !important; border-radius: 4px !important; box-shadow: none !important; }
+.glass-app-shell .legend-dot.blue-dot { background: #533afd; }
+.glass-app-shell .live-dot { background: #533afd; box-shadow: 0 0 0 3px rgba(83, 58, 253, .1); }
+
+/* Flat activity and data surfaces */
+.glass-app-shell .activity-row, .glass-app-shell .workflow-step,
+.glass-app-shell .preview-table>div, .glass-app-shell .recommendation-row,
+.glass-app-shell .workflow-event, .glass-app-shell .history-row,
+.glass-app-shell .report-row { border-color: #e5edf5; border-radius: 4px; box-shadow: none; }
+.glass-app-shell .activity-row, .glass-app-shell .workflow-row, .glass-app-shell .report-row { background: #fff; }
+.glass-app-shell .table-scroll { border: 1px solid #e5edf5; border-radius: 6px; box-shadow: none; }
+.glass-app-shell table th { color: #52677b; background: #fff; font-size: 12px; font-weight: 500; }
+.glass-app-shell table td { color: #061b31; border-color: #e5edf5; font-size: 13px; }
+.theme-dark .glass-app-shell .activity-row, .theme-dark .glass-app-shell .workflow-row,
+.theme-dark .glass-app-shell .report-row { color: #eef3f9; background: #10243a; }
+.theme-dark .glass-app-shell table th { color: #bdc9d6; background: #0d2035; }
+.theme-dark .glass-app-shell table td { color: #eef3f9; border-color: #2a3e53; }
+.glass-app-shell .status-pill, .glass-app-shell .soft-tag, .glass-app-shell .priority,
+.glass-app-shell .availability, .glass-app-shell .risk-badge { border-radius: 999px; box-shadow: none; }
+.glass-app-shell .status-pill, .glass-app-shell .soft-tag { color: #53677b; background: #f4f6f9; border-color: #e5edf5; }
+.glass-app-shell .button:hover, .glass-app-shell .metric-card:hover,
+.glass-app-shell .report-type:hover, .glass-app-shell .engineer-card:hover,
+.glass-app-shell .role-card:hover { box-shadow: none; }
+.glass-app-shell .panel:before, .glass-app-shell .metric-card:before,
+.glass-app-shell .report-type:before, .glass-app-shell .role-card:before,
+.glass-app-shell .engineer-card:before, .cursor-blob { display: none; }
+.glass-app-shell .scroll-progress { background: #533afd; }
+
+/* Login and launch states */
+.glass-root .login-layout { background: #fff; }
+.glass-root .login-story { color: #fff; background: #10243a; border-radius: 6px; box-shadow: none; }
+.glass-root .story-copy h1 { font-size: 48px; font-weight: 300; letter-spacing: -.02em; }
+.glass-root .story-copy h1 em { color: #b9b9f9; }
+.glass-root .story-copy p { color: #c3cfdb; font-size: 16px; }
+.glass-root .story-chips div { border-radius: 4px; background: rgba(255, 255, 255, .06); }
+.glass-root .story-chips div svg { color: #b9b9f9; }
+.glass-root .login-panel { background: #fff; }
+.glass-root .login-card { padding: 28px; border: 1px solid #e5edf5; border-radius: 6px; box-shadow: none; }
+.glass-root .login-card .muted, .glass-root .login-security, .glass-root .login-version { color: #667b8e; }
+.glass-root .login-mini-brand { color: #061b31; }
+.glass-root .form-stack label { color: #253b52; font-size: 14px; }
+.glass-root .form-stack input { min-height: 48px; }
+.glass-root .demo-accounts { background: #fff; border: 1px solid #e5edf5; border-radius: 6px; }
+.glass-root .demo-role-grid button { color: #533afd; background: #fff; border: 1px solid #e5edf5; border-radius: 4px; }
+.glass-root .demo-role-grid button:hover { color: #4330d7; border-color: #b9b9f9; }
+.theme-dark .glass-root .login-layout, .theme-dark .glass-root .login-panel { background: #081a2d; }
+.theme-dark .glass-root .login-card, .theme-dark .glass-root .demo-accounts { color: #eef3f9; background: #10243a; border-color: #2a3e53; }
+.theme-dark .glass-root .login-mini-brand, .theme-dark .glass-root .form-stack label { color: #eef3f9; }
+.theme-dark .glass-root .demo-role-grid button { color: #c4bdff; background: #0d2035; border-color: #2a3e53; }
+
+.intro { background: #fff; }
+.intro-half.top, .intro-half.bottom { background: #fff; }
+.intro-core { color: #061b31; }
+.intro-core:before { display: none; }
+.intro-mark circle { stroke: #b9b9f9; }
+.intro-mark span { color: #fff; background: #533afd; box-shadow: none; border-radius: 6px; }
+.intro-word .word.accent { color: #533afd; }
+.intro-core p { color: #52677b; }
+.intro-bar { background: #e5edf5; }
+.intro-bar i { background: #533afd; }
+.glass-toast { color: #fff; background: #061b31; border: 1px solid #33485e; border-radius: 6px; box-shadow: none; }
+
+@media (max-width: 1200px) {
+  .glass-app-shell .page-content { padding-left: 24px; padding-right: 24px; }
+}
+@media (max-width: 700px) {
+  .glass-app-shell .page-content { padding: 20px 16px 18px; }
+  .glass-app-shell .page-heading { margin-bottom: 24px; }
+  .glass-app-shell .page-heading h1 { font-size: 28px; }
+  .glass-app-shell .panel { padding: 16px; }
+  .glass-app-shell .command-hero { padding: 22px !important; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .rv { translate: 0 10px; scale: 1; }
+  .rv.rv-in { translate: 0 0; transition: translate .35s ease; }
+}
